@@ -28,49 +28,28 @@ The assignment focuses on querying, database design, data manipulation, reportin
 
 ## SQL Concepts Covered
 
-✔ SELECT Statements
-
-✔ WHERE Clause
-
-✔ DISTINCT
-
-✔ LIKE Operator
-
-✔ CASE Statements
-
-✔ GROUP BY
-
-✔ HAVING
-
-✔ Aggregate Functions
-
-✔ Date Functions
-
-✔ Constraints
-
-✔ Primary Key
-
-✔ Foreign Key
-
-✔ CHECK Constraint
-
-✔ JOINS
-
-✔ SELF JOIN
-
-✔ ALTER TABLE
-
-✔ Views
-
-✔ Stored Procedures
-
-✔ Window Functions
-
-✔ Subqueries
-
-✔ Exception Handling
-
-✔ Triggers
+- SELECT Statements
+- WHERE Clause
+- DISTINCT
+- LIKE Operator
+- CASE Statements
+- GROUP BY
+- HAVING
+- Aggregate Functions
+- Date Functions
+- Constraints
+- Primary Key
+- Foreign Key
+- CHECK Constraint
+- JOINS
+- SELF JOIN
+- ALTER TABLE
+- Views
+- Stored Procedures
+- Window Functions
+- Subqueries
+- Exception Handling
+- Triggers
 
 ---
 
